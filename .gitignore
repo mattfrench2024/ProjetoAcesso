@@ -1,0 +1,19 @@
+﻿# Pasta do Visual Studio (não versionar)
+.vs/
+
+# Binários e builds
+bin/
+obj/
+
+# Arquivos de usuário do Visual Studio
+*.user
+*.suo
+*.vcxproj.user
+
+# Arquivos temporários
+*.tmp
+*.log
+*.cache
+
+# Backups
+*.bak
